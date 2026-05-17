@@ -1,0 +1,48 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    
+    width: 1200px;
+    margin: auto;
+}
+a {
+    text-decoration: none;
+}
+.parent_ul,ol{
+    list-style-type: none;
+}
+nav {
+    box-shadow:0 1px 1px rgba(0, 0, 0, .2);
+}
+nav .parent_ul{
+    display: flex;
+    justify-content: space-evenly;
+}
+nav .parent_ul li a{
+    display: inline-block;
+    padding: 12px 15px;
+    color: black;
+}
+nav .parent_ul li a:hover{
+    color: coral;
+}
+nav .parent_ul li:first-child{
+    position: relative;
+}
+nav .parent_ul li:first-child ul{
+    
+    position: absolute;
+    box-shadow:0 1px 1px rgba(0, 0, 0, .2);
+    list-style-type: none;
+    width: 100%
+    top: 80px;
+    visibility:hidden;
+}
+nav .parent_ul li:first-child:hover ul{
+    top: 45px;
+    visibility: visible;
+}
